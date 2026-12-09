@@ -1,0 +1,195 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --red: #800000;
+    --text: #f5f2f2;
+    --muted: #aaa1a1;
+}
+
+body {
+    margin: 0;
+    background: #101010;
+    color: var(--text);
+    font-family: Arial, sans-serif;
+}
+header {
+    min-height: 76px;
+    padding: 0 max(5%, calc((100% - 1040px) / 2));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #302727;
+    background: #141212;
+}
+nav {
+    display: flex;
+    gap: 28px;
+}
+a {
+    color: var(--text);
+    text-decoration: none;
+}
+.logo {
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.logo span,
+footer span:first-child {
+    color: var(--red);
+}
+main {
+    width: min(1040px, 90%);
+    margin: 0 auto;
+}
+.intro {
+    padding: 76px 0 62px;
+    border-bottom: 1px solid #302727;
+}
+.eyebrow {
+    margin: 0 0 12px;
+    color: var(--red);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.intro h1 {
+    margin: 0;
+    font-size: clamp(38px, 7vw, 64px);
+    line-height: 1.08;
+}
+.intro-text {
+    max-width: 500px;
+    margin: 18px 0 0;
+    color: var(--muted);
+    line-height: 1.7;
+}
+.section-title {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin: 38px 0 20px;
+}
+h2 {
+    margin: 0;
+    font-size: 28px;
+}
+.section-title > span {
+    padding-bottom: 4px;
+    color: var(--muted);
+    font-size: 12px;
+}
+.cars {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 70px;
+}
+.card {
+    min-height: 220px;
+    padding: 22px;
+    border: 1px solid #393030;
+    border-radius: 7px;
+    background: linear-gradient(145deg, #211c1c, #171616);
+    transition: border-color 160ms ease, transform 160ms ease;
+}
+.card:hover {
+    transform: translateY(-4px);
+    border-color: var(--red);
+}
+.brand-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+.brand-emblem { width: 90px; height: 90px; margin-bottom: 18px; padding: 8px; border-radius: 50%; background: #fff; object-fit: contain; }
+.car-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+.brand {
+    color: var(--red);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+.number {
+    color: #625858;
+    font-size: 12px;
+}
+.card h3 {
+    margin: 0 0 9px;
+    font-size: 19px;
+}
+.card p {
+    min-height: 42px;
+    margin: 0 0 18px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+.details {
+    display: flex;
+    gap: 8px;
+}
+.details span {
+    padding: 5px 9px;
+    border: 1px solid #393030;
+    border-radius: 4px;
+    color: #c5baba;
+    font-size: 11px;
+}
+footer {
+    min-height: 68px;
+    padding: 16px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #302727;
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 700px) {
+    .cars {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        min-height: 0;
+    }
+
+    header {
+        min-height: 68px;
+        padding: 0 5%;
+    }
+
+    nav {
+        gap: 16px;
+        font-size: 13px;
+    }
+
+    .intro {
+        padding: 58px 0 46px;
+    }
+
+    .section-title {
+        align-items: start;
+        gap: 12px;
+        flex-direction: column;
+    }
+
+    footer {
+        align-items: flex-start;
+        gap: 8px;
+        flex-direction: column;
+    }
+}
