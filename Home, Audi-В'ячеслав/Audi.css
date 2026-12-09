@@ -1,0 +1,94 @@
+
+body {
+    margin: 0;
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: #080808;
+}
+
+header h2 {
+    color: #900020;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #900020;
+}
+
+.slider {
+    width: 100%;
+    height: 600px;
+}
+
+.slides {
+    width: 100%;
+    height: 100%;
+}
+
+.audi-slide {
+    height: 100%;
+    background:
+            linear-gradient(to right, #000 5%, transparent 100%),
+            url("https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=1600");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.info {
+    margin-left: 10%;
+    max-width: 450px;
+}
+
+.info h1 {
+    font-size: 65px;
+    margin-bottom: 10px;
+}
+
+.info p {
+    font-size: 20px;
+    color: #ccc;
+}
+
+.info a {
+    display: inline-block;
+    padding: 13px 30px;
+    margin-top: 20px;
+    background: #800020;
+    color: white;
+    text-decoration: none;
+}
+
+.about {
+    padding: 50px 10%;
+    background: #171717;
+}
+
+.about h2 {
+    color: #a00035;
+}
+
+.about p {
+    color: #ccc;
+    font-size: 18px;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    background: #080808;
+}
